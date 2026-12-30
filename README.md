@@ -14,7 +14,7 @@
 
 ## 📌 Sobre
 
-Esse é um relógio feito só com HTML, CSS e JavaScript. Fiz ele em 2024, acompanhando o vídeo [**Relógio Digital DINÂMICO**](https://www.youtube.com/watch?v=GK0ok3ZCXwM), da **Larissa Kich**.
+Esse é um mini projeto de estudo que fiz em 2024 só com HTML, CSS e JavaScript, para praticar como trabalhar com data e hora.
 
 A hora vem do próprio computador ou celular de quem abre a página, então ela segue o fuso horário de cada pessoa.
 
