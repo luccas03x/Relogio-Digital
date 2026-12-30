@@ -47,3 +47,20 @@ body {
 .relogio span.tempo{
     font-size: 10px;
 }
+
+/* Celulares: tudo diminui junto com a largura da tela */
+@media (max-width: 600px) {
+    .relogio {
+        width: 92vw;
+        height: 34vw;
+    }
+
+    .relogio div {
+        width: 27vw;
+        height: 29vw;
+    }
+
+    .relogio span {
+        font-size: 11vw;
+    }
+}

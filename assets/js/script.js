@@ -2,7 +2,7 @@ const horas = document.getElementById('horas');
 const minutos = document.getElementById('minutos');
 const segundos = document.getElementById('segundos');
 
-const relogio = setInterval(function time(){
+function time(){
     let dateToday = new Date();
     let hr = dateToday.getHours();
     let min = dateToday.getMinutes();
@@ -17,4 +17,8 @@ const relogio = setInterval(function time(){
     horas.textContent = hr;
     minutos.textContent = min;
     segundos.textContent = s;
-})
+}
+
+// Mostra a hora assim que a página abre e atualiza a cada segundo
+time();
+const relogio = setInterval(time, 1000);
