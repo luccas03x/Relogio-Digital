@@ -40,9 +40,3 @@ A hora vem do próprio computador ou celular de quem abre a página, então ela 
 - Colocar um zero na frente dos números menores que 10
 - Atualizar os números na tela com `textContent`
 - Centralizar o relógio e distribuir os blocos com Flexbox
-
-## 🙏 Créditos
-
-Esse é um projeto de estudo feito acompanhando o [vídeo](https://www.youtube.com/watch?v=GK0ok3ZCXwM) da **Larissa Kich** no YouTube.
-
-A fonte Open Sans é do [Google Fonts](https://fonts.google.com/specimen/Open+Sans).
